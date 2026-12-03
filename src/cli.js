@@ -1,5 +1,7 @@
-
+#!/usr/bin/env node
 'use strict';
+
+// Módulo de interfaz: interpreta comandos y conecta dominio + persistencia.
 
 const path = require('path');
 const { cargar, guardar } = require('./almacenamiento');
@@ -31,7 +33,7 @@ function ejecutar(args, ruta) {
 
   switch (comando) {
     case 'agregar': {
-      const r = crearTarea(tareas, resto[0]);
+      const r = crearTarea(tareas, resto.join(' '));
       guardar(ruta, r.tareas);
       return `${aviso}Tarea creada: ${formatear(r.tarea)}`;
     }

@@ -80,3 +80,13 @@ test('CP-09 rechaza ids inexistentes o mal formados', () => {
   assert.throws(() => eliminarTarea(tareas, -1), ErrorValidacion);
   assert.throws(() => eliminarTarea(tareas, 1.5), ErrorValidacion);
 });
+
+// ---------- Regresión (defectos hallados en prueba exploratoria) ----------
+
+test('CP-13 (DEF-02) rechaza ids en notación hexadecimal o científica', () => {
+  const tareas = base();
+  assert.throws(() => eliminarTarea(tareas, '0x1'), ErrorValidacion);
+  assert.throws(() => cambiarEstado(tareas, '1e0', 'hecha'), ErrorValidacion);
+  assert.throws(() => eliminarTarea(tareas, ''), ErrorValidacion);
+  assert.equal(eliminarTarea(tareas, '2').tarea.id, 2);
+});

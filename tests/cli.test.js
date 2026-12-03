@@ -34,3 +34,9 @@ test('CP-11c la CLI avisa cuando recupera un archivo dañado', () => {
   fs.writeFileSync(ruta, 'basura', 'utf8');
   assert.match(ejecutar(['listar'], ruta), /Aviso: el archivo de datos estaba dañado/);
 });
+
+test('CP-12 (DEF-01) un título sin comillas conserva todas sus palabras', () => {
+  const ruta = rutaTemporal();
+  assert.match(ejecutar(['agregar', 'Estudiar', 'ISO', '25010'], ruta), /#1 \[pendiente\] Estudiar ISO 25010/);
+  assert.match(ejecutar(['listar'], ruta), /Estudiar ISO 25010/);
+});

@@ -1,5 +1,8 @@
 'use strict';
 
+// Módulo de dominio: reglas de negocio y validación.
+// No toca archivos ni consola, así es fácil de probar.
+
 const ESTADOS = ['pendiente', 'en progreso', 'hecha'];
 const LONGITUD_MAXIMA_TITULO = 100;
 
@@ -33,7 +36,7 @@ function validarEstado(estado) {
 }
 
 function validarId(id) {
-  const numero = Number(id);
+  const numero = /^\d+$/.test(String(id).trim()) ? Number(id) : NaN;
   if (!Number.isInteger(numero) || numero <= 0) {
     throw new ErrorValidacion(`Id inválido: "${id}". Debe ser un entero positivo.`);
   }
