@@ -8,7 +8,7 @@
 | Casos ejecutados | 11 | 13 |
 | Casos aprobados | 11 | 13 |
 | Pruebas automáticas (`npm test`) | 15 de 15 aprobadas | 17 de 17 aprobadas |
-| Cobertura de líneas de `src/` | 92,39 % | 92.61% |
+| Cobertura de líneas de `src/` | 92,39 % | 92,61% |
 | Defectos abiertos | 4 (1 mayor, 3 menores) | 2 (0 críticos, 0 mayores, 2 menores) |
 
 La ejecución 1 se hizo en Windows con Node v24.14.1 (ver plan de pruebas).
@@ -23,7 +23,7 @@ Evidencias en `docs/evidencias/`.
 | Defectos críticos abiertos | conteo | 0 | 0 | Sí |
 | Defectos mayores abiertos | conteo | 0 | (informativo) | N/A |
 | Defectos menores abiertos | conteo | 2 | (informativo) | N/A |
-| Cobertura de código (métrica técnica) | líneas cubiertas / líneas de `src/` | [completar] | ≥ 70 % | Sí |
+| Cobertura de código (métrica técnica) | líneas cubiertas / líneas de `src/` | 92,61 % | ≥ 70 % | Sí |
 
 ## 3. Registro de defectos
 

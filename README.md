@@ -51,3 +51,11 @@ npm run cobertura     # ejecuta las pruebas y muestra cobertura de código
 ## Documentación de calidad
 
 - `docs/01-matriz-calidad.md`: matriz de trazabilidad y criterios de aceptación.
+- `docs/02-plan-pruebas.md`: plan y casos de prueba.
+- `docs/03-metricas-defectos.md`: ejecución, métricas y registro de defectos.
+- `docs/04-dictamen.md`: dictamen y mejoras priorizadas.
+
+## Limitaciones conocidas
+
+- Uso pensado para un solo proceso a la vez (no se probó concurrencia).
+- Defectos menores abiertos: DEF-03 y DEF-04 (ver docs/03-metricas-defectos.md).
