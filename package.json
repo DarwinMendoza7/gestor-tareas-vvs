@@ -5,8 +5,8 @@
   "main": "src/cli.js",
   "scripts": {
     "start": "node src/cli.js",
-    "test": "node --test tests/",
-    "cobertura": "node --test --experimental-test-coverage tests/"
+    "test": "node --test",
+    "cobertura": "node --test --experimental-test-coverage"
   },
   "license": "MIT"
 }
