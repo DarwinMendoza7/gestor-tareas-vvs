@@ -87,6 +87,8 @@ Todos son automatizados; el archivo indica dónde está la prueba.
 | CP-09 | N | R3 | Fiabilidad | Id inexistente, texto, negativo o decimal | Se rechaza con error claro | `tests/tareas.test.js` |
 | CP-10 | R | R2 | Fiabilidad | Archivo JSON dañado o con formato incorrecto | Copia en `.bak` y arranque con lista vacía | `tests/almacenamiento.test.js` |
 | CP-11 | I | RF1–RF4, R1, R2 | Adecuación funcional / Fiabilidad | Flujo completo por la CLI, errores y aviso de recuperación | Mensajes correctos; errores controlados | `tests/cli.test.js` |
+| CP-12 | P | RF1(DEF-01) | Adecuación funcional | Título sin comillas conserva todas sus palabras | Se guarda `Estudiar ISO 25010` completo | `tests/cli.test.js`|
+| CP-13 | N | R1(DEF-02) | Fiabilidad | Ids 0x1, 1e0 o vacío | Se rechazan con error claro | `tests/tareas.test.js` |  
 
 Total: 11 casos (5 positivos, 4 negativos o de límite, 1 de recuperación, 1 de integración),
 todos automatizados.
