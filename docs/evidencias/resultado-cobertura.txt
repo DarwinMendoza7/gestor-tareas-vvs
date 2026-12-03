@@ -1,0 +1,39 @@
+
+> gestor-tareas-vvs@1.0.0 cobertura
+> node --test --experimental-test-coverage
+
+✔ CP-05 guarda tareas en JSON y las recupera idénticas (3.7722ms)
+✔ CP-05b si el archivo no existe, inicia con lista vacía (0.872ms)
+✔ CP-10 recuperación: JSON dañado se respalda y se inicia vacío (3.7398ms)
+✔ CP-10b recuperación: JSON válido pero que no es lista también se trata como dañado (1.9882ms)
+✔ CP-11 flujo integrado: agregar, cambiar estado, listar y eliminar (6.0554ms)
+✔ CP-11b la CLI informa errores de validación y comandos desconocidos (1.6141ms)
+✔ CP-11c la CLI avisa cuando recupera un archivo dañado (2.4771ms)
+✔ CP-01 crea una tarea válida con id, estado inicial y fecha (1.5415ms)
+✔ CP-02 lista todas las tareas y filtra por estado (0.3138ms)
+✔ CP-03 actualiza el estado de una tarea existente (0.6947ms)
+✔ CP-04 elimina una tarea y no reutiliza su id (0.2908ms)
+✔ CP-06 rechaza un título vacío o solo con espacios (0.7009ms)
+✔ CP-07 límite: acepta 100 caracteres y rechaza 101 (0.3311ms)
+✔ CP-08 rechaza un estado inválido sin modificar los datos (0.2054ms)
+✔ CP-09 rechaza ids inexistentes o mal formados (0.3292ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 93.3021
+ℹ start of coverage report
+ℹ ---------------------------------------------------------------------
+ℹ file                 | line % | branch % | funcs % | uncovered lines
+ℹ ---------------------------------------------------------------------
+ℹ src                  |        |          |         | 
+ℹ  almacenamiento.js   | 100.00 |   100.00 |  100.00 | 
+ℹ  cli.js              |  80.00 |    92.31 |   66.67 | 57-69 72-73
+ℹ  tareas.js           | 100.00 |   100.00 |  100.00 | 
+ℹ ---------------------------------------------------------------------
+ℹ all files            |  92.39 |    98.11 |   94.74 | 
+ℹ ---------------------------------------------------------------------
+ℹ end of coverage report
