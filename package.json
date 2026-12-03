@@ -1,0 +1,12 @@
+{
+  "name": "gestor-tareas-vvs",
+  "version": "1.0.0",
+  "description": "Gestor de tareas en Node.js para la actividad de la Unidad 4 (VVS)",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test tests/",
+    "cobertura": "node --test --experimental-test-coverage tests/"
+  },
+  "license": "MIT"
+}
