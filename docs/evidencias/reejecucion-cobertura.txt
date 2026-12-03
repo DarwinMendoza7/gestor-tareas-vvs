@@ -1,0 +1,41 @@
+
+> gestor-tareas-vvs@1.0.0 cobertura
+> node --test --experimental-test-coverage
+
+✔ CP-05 guarda tareas en JSON y las recupera idénticas (3.3191ms)
+✔ CP-05b si el archivo no existe, inicia con lista vacía (0.5122ms)
+✔ CP-10 recuperación: JSON dañado se respalda y se inicia vacío (3.44ms)
+✔ CP-10b recuperación: JSON válido pero que no es lista también se trata como dañado (1.9678ms)
+✔ CP-11 flujo integrado: agregar, cambiar estado, listar y eliminar (5.5234ms)
+✔ CP-11b la CLI informa errores de validación y comandos desconocidos (1.4321ms)
+✔ CP-11c la CLI avisa cuando recupera un archivo dañado (2.8887ms)
+✔ CP-12 (DEF-01) un título sin comillas conserva todas sus palabras (1.4835ms)
+✔ CP-01 crea una tarea válida con id, estado inicial y fecha (1.6735ms)
+✔ CP-02 lista todas las tareas y filtra por estado (0.3188ms)
+✔ CP-03 actualiza el estado de una tarea existente (0.7584ms)
+✔ CP-04 elimina una tarea y no reutiliza su id (0.1403ms)
+✔ CP-06 rechaza un título vacío o solo con espacios (0.4851ms)
+✔ CP-07 límite: acepta 100 caracteres y rechaza 101 (0.188ms)
+✔ CP-08 rechaza un estado inválido sin modificar los datos (0.1292ms)
+✔ CP-09 rechaza ids inexistentes o mal formados (0.1671ms)
+✔ CP-13 (DEF-02) rechaza ids en notación hexadecimal o científica (0.1471ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 99.3928
+ℹ start of coverage report
+ℹ ---------------------------------------------------------------------
+ℹ file                 | line % | branch % | funcs % | uncovered lines
+ℹ ---------------------------------------------------------------------
+ℹ src                  |        |          |         | 
+ℹ  almacenamiento.js   | 100.00 |   100.00 |  100.00 | 
+ℹ  cli.js              |  80.77 |    91.67 |   66.67 | 60-72 75-76
+ℹ  tareas.js           | 100.00 |   100.00 |  100.00 | 
+ℹ ---------------------------------------------------------------------
+ℹ all files            |  92.61 |    98.08 |   94.74 | 
+ℹ ---------------------------------------------------------------------
+ℹ end of coverage report

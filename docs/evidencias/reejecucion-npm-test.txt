@@ -1,0 +1,29 @@
+
+> gestor-tareas-vvs@1.0.0 test
+> node --test
+
+✔ CP-05 guarda tareas en JSON y las recupera idénticas (2.9606ms)
+✔ CP-05b si el archivo no existe, inicia con lista vacía (0.5381ms)
+✔ CP-10 recuperación: JSON dañado se respalda y se inicia vacío (3.4454ms)
+✔ CP-10b recuperación: JSON válido pero que no es lista también se trata como dañado (2.185ms)
+✔ CP-11 flujo integrado: agregar, cambiar estado, listar y eliminar (5.5927ms)
+✔ CP-11b la CLI informa errores de validación y comandos desconocidos (0.8726ms)
+✔ CP-11c la CLI avisa cuando recupera un archivo dañado (2.45ms)
+✔ CP-12 (DEF-01) un título sin comillas conserva todas sus palabras (1.506ms)
+✔ CP-01 crea una tarea válida con id, estado inicial y fecha (1.422ms)
+✔ CP-02 lista todas las tareas y filtra por estado (0.3288ms)
+✔ CP-03 actualiza el estado de una tarea existente (0.1521ms)
+✔ CP-04 elimina una tarea y no reutiliza su id (0.1354ms)
+✔ CP-06 rechaza un título vacío o solo con espacios (0.3596ms)
+✔ CP-07 límite: acepta 100 caracteres y rechaza 101 (0.7534ms)
+✔ CP-08 rechaza un estado inválido sin modificar los datos (0.2418ms)
+✔ CP-09 rechaza ids inexistentes o mal formados (0.2414ms)
+✔ CP-13 (DEF-02) rechaza ids en notación hexadecimal o científica (0.1994ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 88.6236
