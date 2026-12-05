@@ -3,7 +3,7 @@
 ## 1. Identificación
 
 - Producto: Gestor de tareas CLI en Node.js.
-- Versión probada: ver commit evaluado en el informe.
+- Versión probada: 1. 0. 0, commit `35a0324` (corrección de DEF-01 Y DEF-02).
 - Responsable de diseño, ejecución y reporte: Darwin Mendoza.
 - Documento relacionado: `docs/01-matriz-calidad.md`.
 
