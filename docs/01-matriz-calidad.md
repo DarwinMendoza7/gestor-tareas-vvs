@@ -37,9 +37,9 @@ Funciones:
 
 | Necesidad | Atributo | Requisito | Métrica / criterio | Método de prueba | Evidencia | Decisión |
 |---|---|---|---|---|---|---|
-| Gestionar tareas completas | Adecuación funcional | RF1–RF4 operativos | 100 % de operaciones básicas cubiertas por casos | Pruebas funcionales (CP-01 a CP-04) | Salida de `npm test` | Cumple / no cumple |
-| No perder ni corromper datos | Fiabilidad | Rechazar entradas inválidas y recuperarse de JSON dañado | 100 % de casos negativos y de recuperación aprobados | Casos negativos/límite y de recuperación | Registro de ejecución | Cumple / no cumple |
-| Poder corregir y evolucionar el código | Mantenibilidad | Módulos separados (modelo, almacenamiento, CLI) | Cobertura de código ≥ 70 % | Cobertura con herramienta de pruebas | Reporte de cobertura | Cumple / no cumple |
+| Gestionar tareas completas | Adecuación funcional | RF1–RF4 operativos | 100 % de operaciones básicas cubiertas | Pruebas funcionales (CP-01 a CP-04, CP-11, CP-12) | `npm test`: 17 de 17 (`docs/evidencias/reejecucion-npm-test.txt`) | Cumple |
+| No perder ni corromper datos | Fiabilidad | Rechazar entradas inválidas y recuperarse de JSON dañado | 100 % de casos negativos y de recuperación aprobados | CP-06 a CP-10 y CP-13 | `docs/evidencias/reejecucion-npm-test.txt` | Cumple (DEF-03 abierto) |
+| Poder corregir y evolucionar el código | Mantenibilidad | Módulos separados (modelo, almacenamiento, CLI) | Cobertura de código ≥ 70 % | Cobertura con `--experimental-test-coverage` | `docs/evidencias/reejecucion-cobertura.txt`: 92.61 % | Cumple |
 
 ## 5. Criterios de aceptación (fijados antes de probar)
 
